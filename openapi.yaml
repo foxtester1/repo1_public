@@ -1,0 +1,1 @@
+{"openapi": "3.0.1", "info": {"title": "Apifox Test API", "version": "1.0.0"}, "paths": {"/pets": {"get": {"summary": "List pets", "responses": {"200": {"description": "ok"}}}}, "/pets/{id}": {"get": {"summary": "Get pet", "responses": {"200": {"description": "ok"}}}}}}
